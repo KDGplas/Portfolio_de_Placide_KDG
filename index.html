@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - KOUDOUGOU Placide</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<!-- Loader -->
+<div id="loader">
+  <div class="spinner"></div>
+  <p>Chargement... <span id="progress-text">0%</span></p>
+  <div class="progress-container">
+    <div class="progress-bar" id="progress-bar"></div>
+  </div>
+</div>
+
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <h1>Portfolio</h1>
+      
+      <!-- Menu Burger pour Mobile -->
+      <div class="menu-toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+      
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#stats">Statistiques</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="actions">
+        <button id="theme-toggle">🌙</button>
+        <a href="cv.pdf" class="btn">Télécharger CV</a>
+      </div>
+    </nav>
+  </header>
+  
+  <!-- Section Hero -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h2>Bonjour, je suis <span>KOUDOUGOU Placide</span></h2>
+        <p id="typing"></p>
+        <a href="https://wa.me/22673309491" class="btn">Me Contacter</a>
+      </div>
+      <div class="hero-img">
+        <img src="profil1.jpg" alt="Photo de KOUDOUGOU Placide">
+      </div>
+    </div>
+  </section>
+
+  <!-- Section À propos -->
+  <section id="about">
+    <div class="container">
+      <h2>À propos de moi</h2>
+      <p>Je m'appelle KOUDOUGOU Placide, étudiant en première année de Licence en Technologie de Génie Informatique à l'Université Aube Nouvelle de Ouagadougou. Passionné par les technologies de l'information et la résolution de problèmes, 
+                          je me consacre pleinement à l'apprentissage et à l'exploration de l'univers numérique.
+                          Doté d'un esprit curieux, sociable et rigoureux, 
+                          je m'investis aussi bien dans les projets académiques que dans
+                          des initiatives personnelles qui me permettent de développer mes compétences en programmation, en développement web, en base de données et en ingénierie logicielle. Je suis convaincu que le partage des connaissances est un puissant levier de progrès, 
+                          c'est pourquoi j'aime apprendre des autres tout en transmettant ce que j'ai acquis.</p>
+                          <p>En dehors de la technologie, je cultive un vif intérêt pour le sport et la musique, deux passions qui m'aident à équilibrer mon quotidien et à renforcer des qualités comme la discipline, l'esprit d'équipe et la créativité.</p>
+                          <p>
+                          Ce portfolio a pour objectif de présenter mes projets,
+                          compétences et réalisations tout au long de mon parcours en informatique. 
+                          N'hésitez pas à explorer les différentes sections et à me contacter pour toute collaboration ou échange.</p>
+    </div>
+  </section>
+
+  <!-- Section Compétences -->
+    <section id="skills">
+        <div class="container">
+            <h2>Mes Compétences</h2>
+            
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-code category-icon"></i>
+                        Front-end
+                    </h3>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>HTML</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>CSS</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>JavaScript</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-server category-icon"></i>
+                        Back-end
+                    </h3>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>PHP</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Python</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Node.js</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="70%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="fas fa-database category-icon"></i>
+                        Bases de données
+                    </h3>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>ACCES</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>MYSQL</span>
+                            <span>65%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="65%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>SQLite</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-pill">
+                    <i class="fab fa-html5 skill-icon"></i>
+                    <span>HTML</span>
+                </div>
+                <div class="skill-pill">
+                    <i class="fab fa-css3-alt skill-icon"></i>
+                    <span>CSS</span>
+                </div>
+                <div class="skill-pill">
+                    <i class="fab fa-js-square skill-icon"></i>
+                    <span>JavaScript</span>
+                </div>
+                <div class="skill-pill">
+                    <i class="fab fa-php skill-icon"></i>
+                    <span>PHP</span>
+                </div>
+                <div class="skill-pill">
+                    <i class="fas fa-database skill-icon"></i>
+                    <span>MySQL</span>
+                </div>
+                <div class="skill-pill">
+                    <i class="fab fa-python skill-icon"></i>
+                    <span>Python</span>
+                </div>
+                <div class="skill-pill">
+                    <i class="fas fa-copyright skill-icon"></i>
+                    <span>C</span>
+                </div>
+                 <div class="skill-pill">
+                    <i class="fab fa-wordpress skill-icon"></i>
+                    <span>Wordpress</span>
+                </div>
+                <div class="skill-pill">
+                    <i class="fab fa-git-alt skill-icon"></i>
+                    <span>Git</span>
+                </div>
+            </div>
+        </div>
+    </section>
+ <!-- Section Statistiques -->
+    <section id="stats">
+        <div class="container">
+            <h2>Mes Statistiques</h2>
+            <div class="stats-container">
+                <div class="stat">
+                    <i class="fas fa-code stat-icon"></i>
+                    <span class="counter" data-target="10">0</span>+
+                    <p>Projets réalisés</p>
+                </div>
+                <div class="stat">
+                    <i class="fas fa-cogs stat-icon"></i>
+                    <span class="counter" data-target="30">0</span>+
+                    <p>Compétences acquises</p>
+                </div>
+                <div class="stat">
+                    <i class="fas fa-laptop-code stat-icon"></i>
+                    <span class="counter" data-target="5">0</span>+
+                    <p>Technologies maîtrisées</p>
+                </div>
+                <div class="stat">
+                    <i class="fas fa-clock stat-icon"></i>
+                    <span class="counter" data-target="100">0</span>+
+                    <p>Heures de pratique</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projects">
+        <div class="container">
+            <h2>Mes Projets</h2>
+            <div class="projects-container">
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="img5.jpg" alt="Site Agence Immobilière">
+                    </div>
+                    <div class="project-content">
+                        <h3>Site pour une Agence Immobilière</h3>
+                        <p>Développement d'un site de gestion d'une agence immobilière en ligne avec formulaire d'inscription et prise de rendez-vous.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML/CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag">PHP</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fas fa-eye"></i> Voir le projet
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> Code source
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="img2.jpg" alt="Application de gestion">
+                    </div>
+                    <div class="project-content">
+                        <h3>Application de gestion d'une Bibliothèque en ligne</h3>
+                        <p>App de gestion de tâches réalisée avec Html, Css, php, JavaScript et MySQL. Permet de visioner, ajouter a la liste et s'inscrire dans une Bibliothèque.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">PHP</span>
+                            <span class="project-tag">MySQL</span>
+                            <span class="project-tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fas fa-eye"></i> Voir le projet
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> Code source
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="project-card">
+                    <div class="project-img">
+                        <img src="img7.jpg" alt="Portfolio interactif">
+                    </div>
+                    <div class="project-content">
+                        <h3>De petit projet en JavaScript</h3>
+                        <p>Création de jeu, lecteur audio, calendrier, maitrise des API, confection de Navbar, des jeux Quiz, etc...</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML/CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag">Design</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fas fa-eye"></i> Voir le projet
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> Code source
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+
+                 <div class="project-card">
+                    <div class="project-img">
+                        <img src="img4.jpg" alt="Portfolio interactif">
+                    </div>
+                    <div class="project-content">
+                        <h3>De petits projets en C et en Python</h3>
+                        <p>Création de ce site pour calculer les notes, maitrise des fichiers, structures, des variables, ainsi que les bases de c et Python.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">C</span>
+                            <span class="project-tag">Python</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fas fa-eye"></i> Voir le projet
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> Code source
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="project-card">
+                    <div class="project-img">
+                        <img src="img6.jpg" alt="Portfolio interactif">
+                    </div>
+                    <div class="project-content">
+                        <h3>Des bases en Réseau </h3>
+                        <p>Confection de cable réseau et installation réseau</p>
+                        <div class="project-tags">
+                            <span class="project-tag">adresse Ip</span>
+                            <span class="project-tag">modèle Osi</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fas fa-eye"></i> Voir le projet
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> Code source
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="img1.jpg" alt="Portfolio interactif">
+                    </div>
+                    <div class="project-content">
+                        <h3>Portfolio interactif</h3>
+                        <p>Création de ce site pour mettre en avant mes compétences et projets. Design moderne et responsive.</p>
+                        <div class="project-tags">
+                            <span class="project-tag">HTML/CSS</span>
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag">Design</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fas fa-eye"></i> Voir le projet
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github"></i> Code source
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Section Contact -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <h2 class="section-title">Contactez-moi</h2>
+    
+    <div class="contact-container">
+      <div class="contact-left-side">
+        <div class="contact-info">
+          <h3>Parlons de votre projet</h3>
+          <p>Je suis disponible pour discuter de vos projets web. N'hésitez pas à me contacter en utilisant le formulaire ou les informations ci-dessous.</p>
+          
+          <div class="contact-info-item">
+            <div class="social-img-container">
+              <img src="localisation.jpeg" alt="adresse" class="social-img">
+            </div>
+            <div class="contact-details">
+              <h4>Adresse</h4>
+              <p>Ouagadougou, Burkina Faso</p>
+            </div>
+          </div>
+          
+          <div class="contact-info-item">
+            <div class="social-img-container">
+              <img src="gmail.png" alt="gmail" class="social-img">
+            </div>
+            <div class="contact-details">
+              <h4>Email</h4>
+              <p>
+                <a href="mailto:placidekoudougou226@gmail.com" class="email-link">
+                  placidekoudougou226@gmail.com
+                </a>
+              </p>
+            </div>
+          </div>
+          
+          <div class="contact-info-item">
+            <div class="social-img-container">
+              <img src="tel.jpeg" alt="Telephone" class="social-img">
+            </div>
+            <div class="contact-details">
+              <h4>Téléphone</h4>
+              <p><a href="https://wa.me/22673309491">+226 73 30 94 91</a></p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="social-section">
+          <h3>Suivez-moi sur les réseaux sociaux</h3>
+          <div class="social-container">
+            <a href="https://www.tiktok.com/@placidekoudougou?_t=ZS-8zdahHQs6pG&_r=1" target="_blank" class="social-item tiktok">
+              <div class="social-img-container">
+                <img src="tiktok.jpeg" alt="TikTok" class="social-img">
+              </div>
+              <span class="social-name">TikTok</span>
+            </a>
+            
+            <a href="https://wa.me/22673309491" target="_blank" class="social-item whatsapp">
+              <div class="social-img-container">
+                <img src="whatsapp.png" alt="WhatsApp" class="social-img">
+              </div>
+              <span class="social-name">WhatsApp</span>
+            </a>
+            
+            <a href="https://www.facebook.com/profile.php?id=100071884233454" target="_blank" class="social-item facebook">
+              <div class="social-img-container">
+                <img src="facebook.png" alt="Facebook" class="social-img">
+              </div>
+              <span class="social-name">Facebook</span>
+            </a>
+            
+            <a href="https://github.com/KDGplas" target="_blank" class="social-item github">
+              <div class="social-img-container">
+                <img src="github.jpeg" alt="GitHub" class="social-img">
+              </div>
+              <span class="social-name">GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="contact-form">
+        <form action="https://formsubmit.co/placidekoudougou226@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Nouveau message depuis votre portfolio">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          
+          <div class="form-group">
+            <label for="name">Nom complet</label>
+            <input type="text" id="name" name="name" class="form-control" placeholder="Votre nom" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Adresse email</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="Votre email" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="subject">Sujet</label>
+            <input type="text" id="subject" name="subject" class="form-control" placeholder="Sujet de votre message" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" class="form-control" placeholder="Votre message" required></textarea>
+          </div>
+          
+          <button type="submit" class="submit-btn">
+            <i class="fas fa-paper-plane"></i> Envoyer le message
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 KOUDOUGOU Placide - Tous droits réservés</p>
+    </div>
+  </footer>
+</body>
+</html>
